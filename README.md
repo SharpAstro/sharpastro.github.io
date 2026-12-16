@@ -97,7 +97,7 @@ which were renamed in December 2026 and which a model trained before then gets w
   `profile/README.md`. When a library is added or a package id changes, edit it too.
 - **`guide/viewer.md` is generated** from `guide/viewer.html`, so never edit it.
 - `/tianwen/llms.txt` and `/Fonts.Lib/llms.txt` belong to those repositories. The most specific file
-  wins, so this one only links the first.
+  wins, so this one links both.
 
 After editing a guide page, `llms.txt` or the library catalogue:
 
