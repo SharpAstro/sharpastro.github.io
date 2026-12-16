@@ -30,6 +30,7 @@ A widget written against DIR.Lib draws on the desktop through Vulkan, in a brows
 - [WebGl.Renderer](https://raw.githubusercontent.com/SharpAstro/WebGl.Renderer/HEAD/README.md): draws DIR.Lib in the browser through Blazor WebAssembly and WebGL2. Package: `SharpAstro.WebGl`
 - [Console.Lib](https://raw.githubusercontent.com/SharpAstro/Console.Lib/HEAD/README.md): terminal applications with dock layouts, widgets, mouse and keyboard input, and Sixel graphics. Packages: `SharpAstro.Console`, and `SharpAstro.Mdcat` for the `mdcat` tool, which is cat for markdown
 - [Fonts.Lib](https://raw.githubusercontent.com/SharpAstro/Fonts.Lib/HEAD/README.md): OpenType and TrueType loading, hinting, rasterising and shaping, with colour glyphs, variable fonts, Type 1 and WOFF/WOFF2. Packages: `SharpAstro.Fonts`, `SharpAstro.Fonts.Shaping`
+- [Fonts.Lib demo](https://sharpastro.github.io/Fonts.Lib/llms.txt): the llms.txt for the browser demo, which draws the same text with the library and with the browser, and how to link to a comparison
 - [AppShell](https://raw.githubusercontent.com/SharpAstro/AppShell/HEAD/README.md): single-instance desktop applications: a later launch hands its file to the window already open. Package: `SharpAstro.AppShell`
 
 ## Image and file formats
