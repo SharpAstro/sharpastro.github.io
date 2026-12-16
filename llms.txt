@@ -1,0 +1,58 @@
+# SharpAstro
+
+> Open-source .NET for astrophotography: TianWen, an imaging suite that controls telescopes and cameras, runs unattended sessions, plate-solves and stacks; and the general-purpose .NET libraries written for it (UI and layout, Vulkan and WebGL rendering, terminal UI, fonts, image codecs, compression, serial ports, LAN discovery).
+
+Things worth knowing before writing code against any of this:
+
+- **Every NuGet package id starts with `SharpAstro.`** They were renamed in December 2026, so an id remembered from before then is the old one. `TianWen.Lib`, `DIR.Lib`, `Console.Lib`, `SdlVulkan.Renderer`, `WebGl.Renderer`, `FC.SDK`, `FITS.Lib`, `SER.Lib`, `Lzip.Lib`, `LAN.Lib`, `Serial.Lib`, `Node.Lib`, `TianWen.DAL` and the camera SDKs are deprecated on nuget.org and get no new versions. The current id is given with each library below.
+- **Only the package ids changed.** Assemblies and namespaces keep the old names: the package is `SharpAstro.DIR` and the code says `using DIR.Lib;`.
+- **Never mix an old id and a new one in one project.** The same assembly is then restored twice and the build fails with CS0433.
+- The GitHub repositories still carry the old names, and are the links below.
+- The libraries target .NET 10 and are built for NativeAOT and trimming. They are managed code, except where a package wraps a native one: the camera SDK packages bundle the vendor's binaries, and SdlVulkan.Renderer needs SDL3 and a Vulkan driver.
+- TianWen is AGPL-3.0-or-later with an additional permission for linking proprietary vendor SDKs. Most of the libraries are MIT; check the repository's own licence.
+
+Each README linked below is the raw markdown. A repository's `HEAD` is its default branch.
+
+## Applications
+
+- [TianWen](https://raw.githubusercontent.com/SharpAstro/tianwen/HEAD/README.md): the imaging suite: desktop GUI, command line with a terminal UI, headless server with a REST and WebSocket API, and FITS viewer. Windows, Linux and macOS, on x64 and ARM64. Library package: `SharpAstro.TianWen`
+- [TianWen in more detail](https://sharpastro.github.io/tianwen/llms.txt): the llms.txt for TianWen: its documentation, its server API, and how to link to an object in the browser sky atlas
+- [Astro Photo Viewer user guide](https://sharpastro.github.io/guide/viewer.md): opening FITS, SER, TIFF and Canon RAW files, stretching, colour calibration, plate solving, comparing frames, planetary stacking, and every keyboard shortcut
+- [openphd2-multiscope](https://raw.githubusercontent.com/SharpAstro/openphd2-multiscope/HEAD/README.md): lets several imaging programs (N.I.N.A., SGP, APT), one per camera, share one PHD2, and dithers only once all of them have asked. Does not need TianWen
+- [usbreset](https://github.com/SharpAstro/usbreset): resets a stuck USB device without unplugging it
+
+## User interface and rendering
+
+A widget written against DIR.Lib draws on the desktop through Vulkan, in a browser through WebGL and in a terminal.
+
+- [DIR.Lib](https://raw.githubusercontent.com/SharpAstro/DIR.Lib/HEAD/README.md): device-independent input, rendering, widgets and the declarative layout engine. Package: `SharpAstro.DIR`
+- [SdlVulkan.Renderer](https://raw.githubusercontent.com/SharpAstro/SdlVulkan.Renderer/HEAD/README.md): draws DIR.Lib on the desktop through SDL3 and Vulkan. Package: `SharpAstro.SdlVulkan`
+- [WebGl.Renderer](https://raw.githubusercontent.com/SharpAstro/WebGl.Renderer/HEAD/README.md): draws DIR.Lib in the browser through Blazor WebAssembly and WebGL2. Package: `SharpAstro.WebGl`
+- [Console.Lib](https://raw.githubusercontent.com/SharpAstro/Console.Lib/HEAD/README.md): terminal applications with dock layouts, widgets, mouse and keyboard input, and Sixel graphics. Packages: `SharpAstro.Console`, and `SharpAstro.Mdcat` for the `mdcat` tool, which is cat for markdown
+- [Fonts.Lib](https://raw.githubusercontent.com/SharpAstro/Fonts.Lib/HEAD/README.md): OpenType and TrueType loading, hinting, rasterising and shaping, with colour glyphs, variable fonts, Type 1 and WOFF/WOFF2. Packages: `SharpAstro.Fonts`, `SharpAstro.Fonts.Shaping`
+- [AppShell](https://raw.githubusercontent.com/SharpAstro/AppShell/HEAD/README.md): single-instance desktop applications: a later launch hands its file to the window already open. Package: `SharpAstro.AppShell`
+
+## Image and file formats
+
+- [Codecs](https://raw.githubusercontent.com/SharpAstro/Codecs/HEAD/README.md): managed image codecs (PNG, JPEG, TIFF, WebP, HEIF, JPEG 2000, JPEG XL, JPEG XR, OpenEXR, JBIG2 and more, plus EXIF and ICC) behind one entry point that detects the format. Package: `SharpAstro.Codecs`, or one per format such as `SharpAstro.Png`
+- [FITS.Lib](https://raw.githubusercontent.com/SharpAstro/FITS.Lib/HEAD/README.md): reads and writes FITS, including tile-compressed `.fz` and multi-extension files. Package: `SharpAstro.FITS`
+- [SER.Lib](https://raw.githubusercontent.com/SharpAstro/SER.Lib/HEAD/README.md): reads and writes SER planetary video, memory-mapped, with direct access to any frame. Package: `SharpAstro.Ser`
+- [Lzip.Lib](https://raw.githubusercontent.com/SharpAstro/Lzip.Lib/HEAD/README.md): lzip (LZMA1) compression and decompression, with parallel decoding of multi-member files. Package: `SharpAstro.Lzip`
+
+## Devices
+
+- [TianWen.DAL](https://raw.githubusercontent.com/SharpAstro/TianWen.DAL/HEAD/README.md): the vendor-neutral interfaces the camera SDK packages implement. Package: `SharpAstro.TianWen.DAL`
+- [ZWOptical.SDK](https://raw.githubusercontent.com/SharpAstro/ZWOptical.SDK/HEAD/README.md): ZWO ASI cameras, EAF focusers and EFW filter wheels. Package: `SharpAstro.ZWOptical.SDK`
+- [QHYCCD.SDK](https://raw.githubusercontent.com/SharpAstro/QHYCCD.SDK/HEAD/README.md): QHYCCD cameras. Package: `SharpAstro.QHYCCD.SDK`
+- [PlayerOne.SDK](https://raw.githubusercontent.com/SharpAstro/PlayerOne.SDK/HEAD/README.md): Player One cameras and filter wheels. Package: `SharpAstro.PlayerOne.SDK`
+- [ToupTek.SDK](https://raw.githubusercontent.com/SharpAstro/ToupTek.SDK/HEAD/README.md): ToupTek cameras and the brands built on the same SDK (Altair, Omegon, OGMA, MallinCam and others). Package: `SharpAstro.ToupTek.SDK`
+- [SVBony.SDK](https://raw.githubusercontent.com/SharpAstro/SVBony.SDK/HEAD/README.md): SVBONY cameras. Package: `SharpAstro.SVBony.SDK`
+- [FC.SDK](https://raw.githubusercontent.com/SharpAstro/FC.SDK/HEAD/README.md): Canon EOS control over USB and Wi-Fi in managed C#, with no Canon binaries. Packages: `SharpAstro.Canon.SDK`, and `SharpAstro.Canon.SDK.Raw` for CR2 and CR3 files
+- [Canon.EDSDK](https://raw.githubusercontent.com/SharpAstro/Canon.EDSDK/HEAD/README.md): bindings for Canon's own EDSDK. Not on nuget.org: build it from source, or use FC.SDK
+
+## Other .NET libraries
+
+- [Serial.Lib](https://raw.githubusercontent.com/SharpAstro/Serial.Lib/HEAD/README.md): serial port I/O with cancellation and deadlines that hold on cheap USB adapters, typed failures, and ports listed with a stable hardware identity. Package: `SharpAstro.Serial`
+- [LAN.Lib](https://raw.githubusercontent.com/SharpAstro/LAN.Lib/HEAD/README.md): finds peers on the local network. Package: `SharpAstro.LAN`
+- [LALR.CC](https://raw.githubusercontent.com/SharpAstro/LALR.CC/HEAD/README.md): LALR(1) parser generator and runtime for C#, with a YAML grammar and a Roslyn source generator. Package: `SharpAstro.LALR.CC`
+- [Node.Lib](https://raw.githubusercontent.com/SharpAstro/Node.Lib/HEAD/README.md): the pieces a per-user background process shares: its socket and lock, starting it detached, and hosting it in ASP.NET Core. Packages: `SharpAstro.Node`, `SharpAstro.Node.Hosting`

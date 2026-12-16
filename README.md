@@ -86,3 +86,27 @@ without anyone noticing, which is exactly what had already happened.
 Then open <http://127.0.0.1:5177/>. Serve it over HTTP rather than opening the file directly: under
 `file://` the browser blocks the self-hosted fonts as a cross-origin request and the page renders in
 fallback faces.
+
+## llms.txt, for agents
+
+`llms.txt` follows <https://llmstxt.org>: a short markdown file that tells a coding agent or a chat
+assistant what is here and links the markdown behind it. What it is mostly for is the package ids,
+which were renamed in December 2026 and which a model trained before then gets wrong.
+
+- **It is written by hand and is a third place a library is listed**, after `index.html` and
+  `profile/README.md`. When a library is added or a package id changes, edit it too.
+- **`guide/viewer.md` is generated** from `guide/viewer.html`, so never edit it.
+- `/tianwen/llms.txt` and `/Fonts.Lib/llms.txt` belong to those repositories. The most specific file
+  wins, so this one only links the first.
+
+After editing a guide page, `llms.txt` or the library catalogue:
+
+    python tools/build-llms.py --online
+
+It writes the markdown again and fails when a library on `index.html` is missing from `llms.txt`, when
+the file breaks the format, or when a link no longer answers. Without `--online` it asks nothing of the
+network.
+
+**`.nojekyll` has to stay.** This site is published from the branch, where GitHub runs Jekyll by
+default, and Jekyll turns a `.md` file into an `.html` page: `guide/viewer.md` would come out as
+`guide/viewer.html`, on top of the real one.
