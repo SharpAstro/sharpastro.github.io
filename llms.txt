@@ -48,7 +48,7 @@ A widget written against DIR.Lib draws on the desktop through Vulkan, in a brows
 - [ToupTek.SDK](https://raw.githubusercontent.com/SharpAstro/ToupTek.SDK/HEAD/README.md): ToupTek cameras and the brands built on the same SDK (Altair, Omegon, OGMA, MallinCam and others). Package: `SharpAstro.ToupTek.SDK`
 - [SVBony.SDK](https://raw.githubusercontent.com/SharpAstro/SVBony.SDK/HEAD/README.md): SVBONY cameras. Package: `SharpAstro.SVBony.SDK`
 - [FC.SDK](https://raw.githubusercontent.com/SharpAstro/FC.SDK/HEAD/README.md): Canon EOS control over USB and Wi-Fi in managed C#, with no Canon binaries. Packages: `SharpAstro.Canon.SDK`, and `SharpAstro.Canon.SDK.Raw` for CR2 and CR3 files
-- [Canon.EDSDK](https://raw.githubusercontent.com/SharpAstro/Canon.EDSDK/HEAD/README.md): bindings for Canon's own EDSDK. Not on nuget.org: build it from source, or use FC.SDK
+- [Canon.EDSDK](https://raw.githubusercontent.com/SharpAstro/Canon.EDSDK/HEAD/README.md): bindings for Canon's own EDSDK. SharpAstro does not publish it to nuget.org (the bare `Canon.EDSDK` id there belongs to someone else, not this repository): build it from source, or use FC.SDK
 
 ## Other .NET libraries
 
