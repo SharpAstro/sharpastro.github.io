@@ -19,6 +19,7 @@ Each README linked below is the raw markdown. A repository's `HEAD` is its defau
 - [TianWen in more detail](https://sharpastro.github.io/tianwen/llms.txt): the llms.txt for TianWen: its documentation, its server API, and how to link to an object in the browser sky atlas
 - [Astro Photo Viewer user guide](https://sharpastro.github.io/guide/viewer.md): opening FITS, SER, TIFF and Canon RAW files, stretching, colour calibration, plate solving, comparing frames, planetary stacking, and every keyboard shortcut
 - [openphd2-multiscope](https://raw.githubusercontent.com/SharpAstro/openphd2-multiscope/HEAD/README.md): lets several imaging programs (N.I.N.A., SGP, APT), one per camera, share one PHD2, and dithers only once all of them have asked. Does not need TianWen
+- [skyfi-forwarder](https://raw.githubusercontent.com/SharpAstro/skyfi-forwarder/HEAD/README.md): puts a Sky-Watcher mount on a serial cable onto the network, as a SynScan WiFi adapter does, for the SynScan app, EQMOD, INDI or TianWen
 - [usbreset](https://github.com/SharpAstro/usbreset): resets a stuck USB device without unplugging it
 
 ## User interface and rendering
