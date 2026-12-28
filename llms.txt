@@ -9,7 +9,7 @@ Things worth knowing before writing code against any of this:
 - **Never mix an old id and a new one in one project.** The same assembly is then restored twice and the build fails with CS0433.
 - The GitHub repositories still carry the old names, and are the links below.
 - The libraries target .NET 10 and are built for NativeAOT and trimming. They are managed code, except where a package wraps a native one: the camera SDK packages bundle the vendor's binaries, and SdlVulkan.Renderer needs SDL3 and a Vulkan driver.
-- TianWen is AGPL-3.0-or-later with an additional permission for linking proprietary vendor SDKs. Most of the libraries are MIT; check the repository's own licence.
+- TianWen is AGPL-3.0-or-later with an additional permission for linking proprietary vendor SDKs, and openphd2-multiscope, which has it linked in, is AGPL-3.0-or-later. Most of the libraries are MIT; check the repository's own licence.
 
 Each README linked below is the raw markdown. A repository's `HEAD` is its default branch.
 
