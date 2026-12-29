@@ -23,7 +23,7 @@ from html.parser import HTMLParser
 from urllib.parse import urljoin
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SITE = "https://sharpastro.github.io/"
+SITE = "https://sharpastro.app/"
 REPO_LINK = re.compile(r"https://(?:github\.com|raw\.githubusercontent\.com)/SharpAstro/([\w.\-]+)")
 FILE_LINK = re.compile(r"^- \[[^\]]+\]\(([^)\s]+)\)(?:: .+)?$")
 

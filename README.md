@@ -1,6 +1,6 @@
 # sharpastro.github.io
 
-The SharpAstro organisation site, served at <https://sharpastro.github.io/>.
+The SharpAstro organisation site, served at <https://sharpastro.app/>.
 
 A hand-authored static page: one `index.html`, one stylesheet, self-hosted fonts and a handful of
 screenshots. No build step and no framework, so a change is an edit and a push.
@@ -9,7 +9,7 @@ screenshots. No build step and no framework, so a change is an edit and a push.
 
 GitHub serves an organisation's root site **only** from a repository named exactly
 `<org>.github.io`. Enabling Pages on the org's `.github` repository publishes it at
-`https://sharpastro.github.io/.github/`, which is the same class of URL as a project site and does
+`https://sharpastro.app/.github/`, which is the same class of URL as a project site and does
 not answer the root. Hence this repo.
 
 It coexists with the project sites rather than competing with them: this repo owns `/`, and

@@ -16,8 +16,8 @@ Each README linked below is the raw markdown. A repository's `HEAD` is its defau
 ## Applications
 
 - [TianWen](https://raw.githubusercontent.com/SharpAstro/tianwen/HEAD/README.md): the imaging suite: desktop GUI, command line with a terminal UI, headless server with a REST and WebSocket API, and FITS viewer. Windows, Linux and macOS, on x64 and ARM64. Library package: `SharpAstro.TianWen`
-- [TianWen in more detail](https://sharpastro.github.io/tianwen/llms.txt): the llms.txt for TianWen: its documentation, its server API, and how to link to an object in the browser sky atlas
-- [Astro Photo Viewer user guide](https://sharpastro.github.io/guide/viewer.md): opening FITS, SER, TIFF and Canon RAW files, stretching, colour calibration, plate solving, comparing frames, planetary stacking, and every keyboard shortcut
+- [TianWen in more detail](https://sharpastro.app/tianwen/llms.txt): the llms.txt for TianWen: its documentation, its server API, and how to link to an object in the browser sky atlas
+- [Astro Photo Viewer user guide](https://sharpastro.app/guide/viewer.md): opening FITS, SER, TIFF and Canon RAW files, stretching, colour calibration, plate solving, comparing frames, planetary stacking, and every keyboard shortcut
 - [openphd2-multiscope](https://raw.githubusercontent.com/SharpAstro/openphd2-multiscope/HEAD/README.md): lets several imaging programs (N.I.N.A., SGP, APT), one per camera, share one PHD2, and dithers only once all of them have asked. Does not need TianWen
 - [skyfi-forwarder](https://raw.githubusercontent.com/SharpAstro/skyfi-forwarder/HEAD/README.md): puts a Sky-Watcher mount on a serial cable onto the network, as a SynScan WiFi adapter does, for the SynScan app, EQMOD, INDI or TianWen
 - [usbreset](https://github.com/SharpAstro/usbreset): resets a stuck USB device without unplugging it
@@ -31,7 +31,7 @@ A widget written against DIR.Lib draws on the desktop through Vulkan, in a brows
 - [WebGl.Renderer](https://raw.githubusercontent.com/SharpAstro/WebGl.Renderer/HEAD/README.md): draws DIR.Lib in the browser through Blazor WebAssembly and WebGL2. Package: `SharpAstro.WebGl`
 - [Console.Lib](https://raw.githubusercontent.com/SharpAstro/Console.Lib/HEAD/README.md): terminal applications with dock layouts, widgets, mouse and keyboard input, and Sixel graphics. Packages: `SharpAstro.Console`, and `SharpAstro.Mdcat` for the `mdcat` tool, which is cat for markdown
 - [Fonts.Lib](https://raw.githubusercontent.com/SharpAstro/Fonts.Lib/HEAD/README.md): OpenType and TrueType loading, hinting, rasterising and shaping, with colour glyphs, variable fonts, Type 1 and WOFF/WOFF2. Packages: `SharpAstro.Fonts`, `SharpAstro.Fonts.Shaping`
-- [Fonts.Lib demo](https://sharpastro.github.io/Fonts.Lib/llms.txt): the llms.txt for the browser demo, which draws the same text with the library and with the browser, and how to link to a comparison
+- [Fonts.Lib demo](https://sharpastro.app/Fonts.Lib/llms.txt): the llms.txt for the browser demo, which draws the same text with the library and with the browser, and how to link to a comparison
 - [AppShell](https://raw.githubusercontent.com/SharpAstro/AppShell/HEAD/README.md): single-instance desktop applications: a later launch hands its file to the window already open. Package: `SharpAstro.AppShell`
 
 ## Image and file formats
